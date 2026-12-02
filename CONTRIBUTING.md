@@ -15,6 +15,16 @@ a follow-up pull request that builds on your work. You stay credited as an
 author. Please leave "Allow edits by maintainers" enabled so changes can be made
 on your branch.
 
+## Issues
+
+We prefer issues over pull requests where possible.
+If you report an issue that is then addressed by the Effect team, you will get special attribution in the release notes!
+
+Make sure you are running the latest version of Effect before filing an bug fix issue.
+The bug you are experiencing may already have been fixed.
+
+Please try to include as much information as possible including a small reproduction.
+
 ## Pull Requests
 
 We welcome contributions via pull requests! Here are some guidelines to help you get started:
