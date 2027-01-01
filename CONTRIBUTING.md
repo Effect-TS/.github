@@ -49,7 +49,14 @@ We welcome contributions via pull requests! Here are some guidelines to help you
 
 ## Nix Users
 
-If you are an existing Nix user, our repositories contain a `.envrc` file that will automatically configure your environment for local development using Nix. To benefit of this, make sure to enable `direnv`:
+If you are an existing Nix user, repositories that contain a `devenv.nix` file can configure your environment for local development with [devenv](https://devenv.sh):
+
+1. [Install devenv](https://devenv.sh/getting-started/).
+2. Run `devenv shell` in the repository to enter the environment.
+
+To activate the environment automatically when you enter the repository, add the [devenv shell hook](https://devenv.sh/auto-activation/) to your shell configuration (for zsh, `eval "$(devenv hook zsh)"` in `~/.zshrc`), then trust the repository once with `devenv allow`.
+
+Repositories that still contain a `.envrc` file use `direnv` instead. To benefit of this, make sure to enable `direnv`:
 
 - [With Home Manager](https://nix-community.github.io/home-manager/options.xhtml#opt-programs.direnv.enable)
 - [With NixOS](https://search.nixos.org/options?channel=23.11&show=programs.direnv.enable&from=0&size=50&sort=relevance&type=packages&query=direnv)
